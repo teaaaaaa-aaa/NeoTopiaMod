@@ -1,23 +1,15 @@
-#the mod name as displayed in-game
-displayName: "Java Mod Template"
+displayName: "NeoTopia"
 
-#the internal name of your mod
-name: "example-java-mod"
+name: "neoTopia"
 
-#your name
-author: "You"
+main: "neoTopia.NeoTopia"
 
-#the fully qualified main class of the mod
-main: "example.ExampleJavaMod"
+author: "tea&pix"
 
-#the mod description as seen in the mod dialog
-description: "A Mindustry Java mod template."
+description: "No matter how many times we fail, we will rebuild the ideal city."
 
-#the mod version
-version: 1.0
+version: 0.1
 
-#the minimum game build required to run this mod
-minGameVersion: 150
+minGameVersion: 151
 
-#this is a java mod
 java: true
